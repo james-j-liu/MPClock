@@ -167,7 +167,7 @@
   ],
   "note": "Conditional on each December outcome; members' latest words carried forward; no new data or market moves assumed; February is an MPR meeting."
  },
- "generated": "2026-12-01 13:19 UTC",
+ "generated": "2026-12-01 13:23 UTC",
  "last_meeting": {
   "date": "2026-11-04",
   "decision_bp": 25,
@@ -201,7 +201,7 @@
     "-1": 0.0,
     "0": 0.0167,
     "1": 0.5574,
-    "2": 0.4221,
+    "2": 0.422,
     "3": 0.0038
    },
    "expected_bp": 35.3,
@@ -643,7 +643,7 @@
    "prev_vote": 1,
    "probs": {
     "-1": 0.0048,
-    "0": 0.2696,
+    "0": 0.2697,
     "1": 0.7122,
     "2": 0.0134,
     "3": 0.0
@@ -814,7 +814,7 @@
    "probs": {
     "-1": 0.0101,
     "0": 0.4369,
-    "1": 0.5467,
+    "1": 0.5466,
     "2": 0.0063,
     "3": 0.0
    },
@@ -1405,7 +1405,7 @@
    "prev_vote": 1,
    "probs": {
     "-1": 0.0498,
-    "0": 0.756,
+    "0": 0.7561,
     "1": 0.1929,
     "2": 0.0012,
     "3": 0.0
@@ -1614,7 +1614,7 @@
    }
   ],
   "markets": {
-   "brent": -17.381,
+   "brent": -17.385,
    "gas": -11.221,
    "energy": -1.43,
    "fx": 0.48,
