@@ -10925,6 +10925,45 @@
 "type": "speech",
 "v": 2
 },
+"828fc30a98da9e97": {
+"blind": true,
+"date": "2026-12-01",
+"dir": {
+"higher": 0.7987,
+"lower": 0.0046,
+"unchanged": 0.1967
+},
+"dir_ev": 0.7941,
+"dir_ev_pass": 0.9026,
+"dir_pass": {
+"higher": 0.9061,
+"lower": 0.0036,
+"unchanged": 0.0903
+},
+"ev": 0.3395,
+"ev_pass": 0.7591,
+"focus": 0.734,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0116,
+"cut_50": 0.0036,
+"hike_25": 0.338,
+"hike_50": 0.0102,
+"hold": 0.6366
+},
+"p_pass": {
+"cut_25": 0.0089,
+"cut_50": 0.0025,
+"hike_25": 0.7318,
+"hike_50": 0.0206,
+"hold": 0.2363
+},
+"pass_chars": 8513,
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Sarah Breeden",
+"type": "speech",
+"v": 2
+},
 "82afa3cf47a7f927": {
 "blind": true,
 "date": "2020-05-28",
