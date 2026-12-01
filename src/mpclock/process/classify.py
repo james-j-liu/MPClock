@@ -113,6 +113,10 @@ class Classifier:
                                {"role": "user", "content": content}]},
             timeout=60,
         )
+        if resp.status_code >= 400:
+            # say what went wrong (model retired, credits, rate limit) rather than a bare
+            # RetryError once the retries are spent
+            print(f"  [classify] {self.model}: HTTP {resp.status_code} {resp.text[:300]}")
         resp.raise_for_status()
         raw = resp.json()["choices"][0]["message"]["content"]
         m = re.search(r"\{.*\}", raw, re.DOTALL)
